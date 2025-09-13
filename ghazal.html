@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test java script</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css" />
+
+ </head>
+   <body>
+    <div class="crud">
+  <!----header-->
+      <div class="head">
+       <h1>CRUD</h1>
+       <p>PORDUCT MANAGEMENT SYSTEM</p>
+       <!-- <button id="themeToggle">🌓 Toggle Theme</button> -->
+       <i class="bi bi-brightness-high-fill" id="toggleDark"></i>
+      </div>
+  <!----end header-->
+
+      <!----input -->
+       <div class="input">
+        <input type="text" placeholder="title" id="title">
+
+          <div class="price">
+            <input onkeyup="gettotal()" type="number" placeholder="Price" id="price">
+            <input onkeyup="gettotal()" type="number" placeholder="Taxes" id="taxes">
+            <input onkeyup="gettotal()" type="number" placeholder="Ads" id="ads">
+            <input onkeyup="gettotal()" type="number" placeholder="Discount" id="discount">
+            <small id="total"></small>
+        </div>
+
+         <input type="number" placeholder="count" id="count">
+         <input type="text" placeholder="category" id="category">
+         <button id="submit"> Create</button>
+       </div>
+      <!----end input-->
+             <!---output -->
+              <div class="output">
+                 <div class="searchblock">
+                    <input onkeyup="searchData(this.value)" type="text" placeholder="Search" id="search">
+                    <div class="btnsearch">
+                     <button onclick="getSearchMood(this.id)" id="searchtitle">Search By Title</button>
+                     <button onclick="getSearchMood(this.id)" id="searchcategory">Search By Category</button>
+                    </div>
+                 </div>  
+                   <div id="deleteAll">
+                     
+                   </div>
+                 <table>
+                    <tr>
+                     <tr>
+                        <th>id</th>
+                        <th>title</th>
+                        <th>price</th>
+                        <th>taxes</th>
+                        <th>ads</th>
+                        <th>discount</th>
+                        <th>total</th>
+                        <th>category</th>
+                        <th>update</th>
+                        <th>delete</th>
+                     </tr>
+                    </tr>
+                    <tbody id="tbody">
+
+                    </tbody>
+                 </table>            
+              </div>
+             <!---End output -->
+    </div>
+       <script src="script.js"></script>
+   </body>
+</html>

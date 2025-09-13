@@ -1,0 +1,127 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+ body{
+   background-color: #222;
+   color: #fff;
+ }
+ body, input, button, table {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+/**/
+i{
+  font-size: 30px;
+  cursor: pointer;
+  position: absolute;
+  left: 95%;
+  transform: translate(-50%, -50%);
+  
+}
+ .crud{
+    margin: auto;
+    width: 80%;
+ }
+ .head{
+     text-align: center;
+     margin: 10px 0;
+     text-transform: uppercase;
+ }
+ input{
+  width: 100%;
+  height: 35px;
+  outline: none;
+  margin: 5px 0;
+  border: none;
+  background-color: #111;
+  border-radius: 5px;
+  padding: 3pX;
+  color: #fff;
+ 
+ }
+ input:focus{
+  background-color: #000;
+  transform: scale(1.02);
+ }
+
+ .price input{
+  width: 22%;
+ }
+
+ #total{
+  background-color:#840e41;
+  padding:12px 20px;
+  border-radius: 5px;
+ }
+ #total::before{
+  content: 'Total:';
+ }
+button{
+  width: 100%;
+  height: 40px;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+  background-color:#840e41; 
+  color: #fff;
+}
+button:hover{
+  background-color: #d41668;
+   letter-spacing: 1px;
+}
+
+#updateData{
+  border-radius:5px;
+  height: 30px;
+  width: 70%;
+  background-color: rgb(180, 103, 2);
+}
+#updateData:hover{
+  background-color:rgb(252, 158, 36);
+   letter-spacing: 1px;
+}
+
+#delete{
+  border-radius:5px;
+  height: 30px;
+  width: 70%;
+  background-color: rgb(134, 17, 9);
+}
+#delete:hover{
+  background-color: #ff2828;
+   letter-spacing: 1px;
+}
+
+
+#submit{
+  margin-top: 5px;
+  
+}
+.searchblock{
+  margin-top:5px;
+}
+.btnsearch{
+  display:flex;
+ justify-content:space-between;
+}
+.btnsearch button{
+  width: 45%;
+  margin-top: 5px;
+}
+
+#deleteAll{
+  margin:20px 0;
+  text-align: center;
+}
+
+table{
+  width: 100%;
+  text-align: center;
+  margin: 10px 0;
+}
+table th{
+  text-transform: uppercase;
+}
+th,td{
+  padding:5px ;
+}
